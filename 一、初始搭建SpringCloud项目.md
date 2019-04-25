@@ -3,7 +3,7 @@
 >    * spring boot 2.1.3.RELEASE
 >    * spring platform Cairo-SR7
 
-### 第一步：创建空项目，并引入基础依赖
+### 创建空项目，并引入基础依赖
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
