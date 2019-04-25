@@ -1,6 +1,6 @@
 > 本项目选用核心依赖版本说明：
->    * spring cloud Finchley.SR2
->    * spring boot 2.1.4.RELEASE
+>    * spring cloud Greenwich.SR2
+>    * spring boot 2.1.3.RELEASE
 >    * spring platform Cairo-SR7
 
 ### 第一步：创建空项目，并引入基础依赖
@@ -34,8 +34,8 @@
         <java.version>1.8</java.version>
         <project.version>1.0-SNAPSHOT</project.version>
 
-        <spring-boot.version>2.1.4.RELEASE</spring-boot.version>
-        <spring-cloud.version>Finchley.SR2</spring-cloud.version>
+        <spring-boot.version>2.1.3.RELEASE</spring-boot.version>
+        <spring-cloud.version>Greenwich.RELEASE</spring-cloud.version>
         <spring-platform.version>Cairo-SR7</spring-platform.version>
     </properties>
 
