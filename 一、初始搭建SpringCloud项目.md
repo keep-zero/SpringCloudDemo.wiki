@@ -15,18 +15,12 @@
     <artifactId>com.springcloud.demo</artifactId>
     <packaging>pom</packaging>
     <version>1.0-SNAPSHOT</version>
-    <modules>
-        <module>springcloud-common</module>
-        <module>springcloud-config</module>
-        <module>springcloud-eureka</module>
-
-    </modules>
 
     <!-- 引入spring boot的依赖 -->
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>2.1.4.RELEASE</version>
+        <version>2.1.3.RELEASE</version>
     </parent>
 
     <properties>
